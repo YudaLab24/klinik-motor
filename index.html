@@ -3,183 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dapur Bu Sari Surabaya</title>
+    <title>Klinik Motor - Bengkel & Toko Onderdil Motor Surabaya</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
-        
-        :root {
-            --terracotta: #d97706;
-            --cream: #fef3c7;
-            --amber-light: #fde68a;
-        }
-        
-        body {
-            font-family: 'Poppins', sans-serif;
-            background: linear-gradient(180deg, #fefDF0 0%, #ffffff 100%);
-        }
-        
-        .terracotta { color: #d97706; }
-        .bg-terracotta { background-color: #d97706; }
-        .border-terracotta { border-color: #d97706; }
-        .hover\:bg-terracotta:hover { background-color: #d97706; }
-        .text-terracotta { color: #d97706; }
-        
-        .card-shadow {
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-        }
-    </style>
-</head>
-<body>
-    <div class="min-h-screen bg-white">
-        <!-- Header -->
-        <header class="bg-gradient-to-r from-amber-50 to-terracotta/5 py-8">
-            <div class="container mx-auto px-4 text-center">
-                <h1 class="text-4xl font-bold text-terracotta mb-2">Dapur Bu Sari Surabaya</h1>
-                <p class="text-lg text-gray-600">Masakan Rumahan Autentik</p>
-            </div>
-        </header>
-
-        <!-- Hero Section -->
-        <section class="py-12 px-4">
-            <div class="container mx-auto max-w-4xl">
-                <div class="text-center mb-12">
-                    <div class="inline-block bg-amber-light bg-terracotta px-4 py-2 rounded-full mb-4">
-                        <span class="bg-terracotta text-white text-sm font-semibold px-3 py-1 rounded">
-                            Kuota Hari Ini Terbatas
-                        </span>
-                    </div>
-                    <p class="text-gray-700 text-lg max-w-2xl mx-auto">
-                        Sistem Pre-Order (PO) & Kuota Harian Terbatas<br>
-                        <span class="text-terracotta font-semibold">Maks 25 porsi/hari</span> | PO Tutup jam 19.00 WIB
-                    </p>
-                </div>
-
-                <!-- Menu Cards -->
-                <div class="space-y-8">
-                    <!-- Menu Item 1 -->
-                    <div class="bg-white rounded-xl shadow-lg card-shadow border border-gray-100 p-6 md:p-8 hover:shadow-xl transition-shadow">
-                        <div class="flex flex-col md:flex-row items-start gap-6">
-                            <div class="flex-1">
-                                <h2 class="text-2xl font-bold text-terracotta mb-3">1. Nasi Empal Suwir Kemangi</h2>
-                                <p class="text-gray-600 mb-4 leading-relaxed">
-                                    Nasi empal dengan suwir ayam kemangi yang autentik, rasa pedas dengan aroma khas
-                                </p>
-                                <div class="flex items-center gap-4 mb-4">
-                                    <span class="text-3xl font-bold text-terracotta">Rp 28.000</span>
-                                </div>
-                                <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20pesan%20Nasi%20Empal%20Suwir%20Kemangi%20sebanyak%201%20porsi.%20Kuota%20hari%20ini%20masih%20tersedia%3F" 
-                                   target="_blank" 
-                                   class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-colors duration-200">
-                                    Pesan via WhatsApp
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Menu Item 2 -->
-                    <div class="bg-white rounded-xl shadow-lg card-shadow border border-gray-100 p-6 md:p-8 hover:shadow-xl transition-shadow">
-                        <div class="flex flex-col md:flex-row items-start gap-6">
-                            <div class="flex-1">
-                                <h2 class="text-2xl font-bold text-terracotta mb-3">2. Ayam Bakar Bumbu Rujak</h2>
-                                <p class="text-gray-600 mb-4 leading-relaxed">
-                                    Ayam bakar dengan bumbu rujak khas Surabaya, sensasi pedas asam yang menggugah selera
-                                </p>
-                                <div class="flex items-center gap-4 mb-4">
-                                    <span class="text-3xl font-bold text-terracotta">Rp 25.000</span>
-                                </div>
-                                <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20pesan%20Ayam%20Bakar%20Bumbu%20Rujak%20sebanyak%201%20porsi.%20Kuota%20hari%20ini%20masih%20tersedia%3F" 
-                                   target="_blank" 
-                                   class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-colors duration-200">
-                                    Pesan via WhatsApp
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Menu Item 3 -->
-                    <div class="bg-white rounded-xl shadow-lg card-shadow border border-gray-100 p-6 md:p-8 hover:shadow-xl transition-shadow">
-                        <div class="flex flex-col md:flex-row items-start gap-6">
-                            <div class="flex-1">
-                                <h2 class="text-2xl font-bold text-terracotta mb-3">3. Garang Asem Ayam Kampung</h2>
-                                <p class="text-gray-600 mb-4 leading-relaxed">
-                                    Garang asem dengan ayam kampung, kuah pedas asam yang hangatkan tubuh
-                                </p>
-                                <div class="flex items-center gap-4 mb-4">
-                                    <span class="text-3xl font-bold text-terracotta">Rp 30.000</span>
-                                </div>
-                                <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20pesan%20Garang%20Asem%20Ayam%20Kampung%20sebanyak%201%20porsi.%20Kuota%20hari%20ini%20masih%20tersedia%3F" 
-                                   target="_blank" 
-                                   class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-colors duration-200">
-                                    Pesan via WhatsApp
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Info Section -->
-        <section class="py-12 px-4 bg-amber-50/50">
-            <div class="container mx-auto max-w-4xl">
-                <h2 class="text-3xl font-bold text-center text-terracotta mb-8">Informasi Penting</h2>
-                
-                <div class="grid md:grid-cols-2 gap-8">
-                    <div class="bg-white rounded-xl p-6 card-shadow">
-                        <h3 class="text-xl font-semibold text-terracotta mb-4">Area Pengiriman</h3>
-                        <p class="text-gray-600">
-                            <span class="font-medium">Wonokromo & Surabaya Selatan</span><br>
-                            Kurir Instan / Ambil di Tempat
-                        </p>
-                    </div>
-                    
-                    <div class="bg-white rounded-xl p-6 card-shadow">
-                        <h3 class="text-xl font-semibold text-terracotta mb-4">Jam & Kuota</h3>
-                        <p class="text-gray-600">
-                            <span class="font-medium">PO Tutup: 19.00 WIB</span><br>
-                            <span class="font-medium text-terracotta">Max: 25 porsi/hari</span>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="text-center mt-12">
-                    <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20bertanya%20tentang%20pre-order%20makanan%20Dapur%20Bu%20Sari.%20Terima%20kasih!" 
-                       target="_blank" 
-                       class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg shadow-lg hover:shadow-xl transition-all duration-200">
-                        Hubungi Kami via WhatsApp
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="bg-terracotta text-white py-8">
-            <div class="container mx-auto px-4 text-center">
-                <p class="text-sm opacity-90">
-                    &copy; 2024 Dapur Bu Sari Surabaya. Semua hak dilindungi.
-                </p>
-                <p class="text-sm opacity-80 mt-2">
-                    WhatsApp: <a href="https://wa.me/6281234567890" class="underline hover:text-amber-300">6281234567890</a>
-                </p>
-            </div>
-        </footer>
-    </div>
-
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const now = new Date();
-            const hours = now.getHours();
-            const minutes = now.getMinutes();
-            const cutoff = hours * 60 + minutes;
-            
-            const badge = document.querySelector('.bg-terracotta');
-            if (badge && cutoff >= 19 * 60) {
-                badge.textContent = 'PO TUTUP - Buka Besok!';
-                badge.classList.add('bg-red-500');
-                badge.classList.remove('bg-terracotta');
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0f172a',
+                        slate: '#64748b',
+                        amber: '#f59e0b',
+                        orange: '#ea580c'
+                    }
+                }
             }
-        });
+        }
     </script>
+</head>
+<body class="bg-slate-100 text-gray-900 font-sans">
+    <!-- Header -->
+    <header class="bg-navy text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Klinik Motor</h1>
+            <div class="text-sm">
+                <p>Bengkel & Toko Onderdil Motor</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-gradient-to-r from-navy to-slate-800 text-white py-20 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Servis Presisi & Onderdil Original</h2>
+            <p class="text-xl mb-6 opacity-90">Berpengalaman lebih dari 10 tahun memberikan servis presisi, perawatan berkala, dan suku cadang original & OEM bergaransi</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="https://wa.me/6281234567890?text=Saya+ingin+booking+servis" target="_blank" class="bg-amber-500 hover:bg-amber-600 text-navy font-bold px-8 py-4 rounded-full text-lg shadow-lg transition">Booking Servis</a>
+                <a href="https://wa.me/6281234567890?text=Saya+ingin+cek+stok+onderdil" target="_blank" class="bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-full text-lg shadow-lg transition">Cek Stok Onderdil</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-3 gap-6 text-center">
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-amber-500">
+                    <div class="text-3xl font-bold text-amber-500 mb-2">10+ Tahun</div>
+                    <p class="text-slate-600 font-medium">Pengalaman</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-orange-500">
+                    <div class="text-3xl font-bold text-orange-500 mb-2">100% Asli</div>
+                    <p class="text-slate-600 font-medium">Spare Part</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-amber-500">
+                    <div class="text-3xl font-bold text-amber-500 mb-2">Garansi</div>
+                    <p class="text-slate-600 font-medium">Servis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="bg-white py-16 px-4">
+        <div class="container mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12 text-navy">Layanan & Produk Utama</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="border border-slate-200 rounded-xl p-6 shadow-lg hover:shadow-xl transition">
+                    <h4 class="text-xl font-bold mb-3 text-navy">Servis Berkala & Tune-Up Injeksi</h4>
+                    <p class="text-slate-600 mb-4"><strong>Mulai Rp 45.000</strong></p>
+                    <ul class="text-slate-600 text-sm mb-4 space-y-2">
+                        <li>✓ Pengecekan menyeluruh</li>
+                        <li>✓ Pembersihan throttle body</li>
+                        <li>✓ Rem & kelistrikan</li>
+                    </ul>
+                    <a href="https://wa.me/6281234567890?text=Saya+ingin+booking+servis+berkala" target="_blank" class="inline-block w-full text-center bg-amber-500 hover:bg-amber-600 text-navy font-semibold py-2 rounded-full transition">Pesan via WA</a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="border border-slate-200 rounded-xl p-6 shadow-lg hover:shadow-xl transition">
+                    <h4 class="text-xl font-bold mb-3 text-navy">Toko Onderdil Original & OEM</h4>
+                    <p class="text-slate-600 mb-4">Ready Stock</p>
+                    <ul class="text-slate-600 text-sm mb-4 space-y-2">
+                        <li>✓ Kampas rem, oli resmi</li>
+                        <li>✓ Aki, ban, V-belt</li>
+                        <li>✓ Rantai set, busi</li>
+                    </ul>
+                    <a href="https://wa.me/6281234567890?text=Saya+ingin+cek+stok+onderdil" target="_blank" class="inline-block w-full text-center bg-orange-500 hover:bg-orange-600 text-white font-semibold py-2 rounded-full transition">Cek Stok via WA</a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="border border-slate-200 rounded-xl p-6 shadow-lg hover:shadow-xl transition">
+                    <h4 class="text-xl font-bold mb-3 text-navy">Overhaul Mesin & Perbaikan Berat</h4>
+                    <p class="text-slate-600 mb-4">Teknisi Senior</p>
+                    <ul class="text-slate-600 text-sm mb-4 space-y-2">
+                        <li>✓ Diagnosa transparan</li>
+                        <li>✓ Estimasi biaya di awal</li>
+                        <li>✓ Garansi pengerjaan</li>
+                    </ul>
+                    <a href="https://wa.me/6281234567890?text=Saya+ingin+booking+overhaul" target="_blank" class="inline-block w-full text-center bg-amber-500 hover:bg-amber-600 text-navy font-semibold py-2 rounded-full transition">Pesan via WA</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="bg-navy text-white py-16 px-4">
+        <div class="container mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-6">Kontak Kami</h3>
+            <p class="text-xl mb-8 opacity-90">Surabaya | Buka Setiap Hari 08.00–17.00 WIB</p>
+            <a href="https://wa.me/6281234567890" target="_blank" class="bg-amber-500 hover:bg-amber-600 text-navy font-bold px-8 py-4 rounded-full text-lg shadow-lg transition">Hubungi via WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-300 py-6 px-4 text-center">
+        <p>&copy; 2024 Klinik Motor. Semua hak dilindungi.</p>
+    </footer>
 </body>
 </html>
